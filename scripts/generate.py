@@ -216,12 +216,14 @@ def update_projects(data):
             open(os.path.join(pdir, fn), "w", encoding="utf-8").write(card_svg(p, t))
         n = esc(p["name"])
         cards.append(f'<a href="{esc(p["url"])}"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/{n}-dark.svg">'
+                     f'<source media="(prefers-color-scheme: light)" srcset="assets/projects/{n}-light.svg">'
                      f'<img src="assets/projects/{n}-light.svg" width="390" alt="{n}"></picture></a>')
     for fn in os.listdir(pdir):
         if fn not in keep:
             os.remove(os.path.join(pdir, fn))
     if len(projects) % 2 == 1 or not projects:
         cards.append('<picture><source media="(prefers-color-scheme: dark)" srcset="assets/soon-dark.svg">'
+                     '<source media="(prefers-color-scheme: light)" srcset="assets/soon-light.svg">'
                      '<img src="assets/soon-light.svg" width="390" alt="More coming soon"></picture>')
     block = '<!--PROJECTS:START-->\n<p align="center">\n' + "\n".join(cards) + '\n</p>\n<!--PROJECTS:END-->'
     path = os.path.join(ROOT, "README.md")
