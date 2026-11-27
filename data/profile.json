@@ -1,7 +1,7 @@
 {
   "followers": 1,
   "repos": 1,
-  "stars": 2,
+  "stars": 13,
   "langs": {
     "Python": 118241,
     "Inno Setup": 3145
@@ -11,7 +11,7 @@
       "name": "zapret-app",
       "desc": "",
       "lang": "Python",
-      "stars": 2,
+      "stars": 13,
       "forks": 0,
       "url": "https://github.com/iamplaho/zapret-app"
     }
@@ -63,8 +63,8 @@
     },
     {
       "label": "Nov",
-      "count": 0
+      "count": 4
     }
   ],
-  "contribs": 25
+  "contribs": 29
 }
