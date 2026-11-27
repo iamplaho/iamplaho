@@ -215,14 +215,14 @@ def update_projects(data):
             keep.add(fn)
             open(os.path.join(pdir, fn), "w", encoding="utf-8").write(card_svg(p, t))
         n = esc(p["name"])
-        cards.append(f'<a href="{esc(p["url"])}"><img src="assets/projects/{n}-dark.svg#gh-dark-mode-only" width="390" alt="{n}">'
-                     f'<img src="assets/projects/{n}-light.svg#gh-light-mode-only" width="390" alt="{n}"></a>')
+        cards.append(f'<a href="{esc(p["url"])}"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/{n}-dark.svg">'
+                     f'<img src="assets/projects/{n}-light.svg" width="390" alt="{n}"></picture></a>')
     for fn in os.listdir(pdir):
         if fn not in keep:
             os.remove(os.path.join(pdir, fn))
     if len(projects) % 2 == 1 or not projects:
-        cards.append('<img src="assets/soon-dark.svg#gh-dark-mode-only" width="390" alt="More coming soon">'
-                     '<img src="assets/soon-light.svg#gh-light-mode-only" width="390" alt="More coming soon">')
+        cards.append('<picture><source media="(prefers-color-scheme: dark)" srcset="assets/soon-dark.svg">'
+                     '<img src="assets/soon-light.svg" width="390" alt="More coming soon"></picture>')
     block = '<!--PROJECTS:START-->\n<p align="center">\n' + "\n".join(cards) + '\n</p>\n<!--PROJECTS:END-->'
     path = os.path.join(ROOT, "README.md")
     text = open(path, encoding="utf-8").read()
