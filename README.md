@@ -47,7 +47,7 @@ You can always reach me on Telegram. Check out my projects below.
 <!--PROJECTS:START-->
 <p align="center">
 <a href="https://github.com/iamplaho/zapret-app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/zapret-app-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/projects/zapret-app-light.svg"><img src="assets/projects/zapret-app-light.svg" width="390" alt="zapret-app"></picture></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/soon-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/soon-light.svg"><img src="assets/soon-light.svg" width="390" alt="More coming soon"></picture>
+<a href="https://github.com/iamplaho/w11-optimization-toolkit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/w11-optimization-toolkit-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/projects/w11-optimization-toolkit-light.svg"><img src="assets/projects/w11-optimization-toolkit-light.svg" width="390" alt="w11-optimization-toolkit"></picture></a>
 </p>
 <!--PROJECTS:END-->
 

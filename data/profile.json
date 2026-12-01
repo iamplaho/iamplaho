@@ -1,6 +1,6 @@
 {
   "followers": 1,
-  "repos": 1,
+  "repos": 2,
   "stars": 12,
   "langs": {
     "Python": 118241,
@@ -14,13 +14,17 @@
       "stars": 12,
       "forks": 0,
       "url": "https://github.com/iamplaho/zapret-app"
+    },
+    {
+      "name": "w11-optimization-toolkit",
+      "desc": "plhni optimize toolkit for win11",
+      "lang": "",
+      "stars": 0,
+      "forks": 0,
+      "url": "https://github.com/iamplaho/w11-optimization-toolkit"
     }
   ],
   "months": [
-    {
-      "label": "Dec",
-      "count": 0
-    },
     {
       "label": "Jan",
       "count": 0
@@ -63,8 +67,12 @@
     },
     {
       "label": "Nov",
-      "count": 5
+      "count": 6
+    },
+    {
+      "label": "Dec",
+      "count": 2
     }
   ],
-  "contribs": 30
+  "contribs": 33
 }
